@@ -4,7 +4,7 @@
     "version": "0.0.0",
     "dependencies": {
         "test-package-with-one-dep": "0.0.0",
-        "underscore": "1.5.1",
+        "underscore": "1.13.8",
         "optimist": "0.6.0"
     }
 }
